@@ -1,0 +1,21 @@
+MOSQUITO ZAPPER — START HERE
+
+1. OPEN index.html IN NOTEPAD.
+2. Press Ctrl+F and search: SUPABASE SETUP
+3. Paste your:
+   - Supabase Project URL
+   - Supabase Publishable key
+4. Save index.html.
+
+DO NOT paste the sb_secret_ key into index.html.
+
+For Netlify:
+- Add SUPABASE_URL
+- Add SUPABASE_SECRET_KEY
+under Production environment variables.
+
+Then redeploy.
+
+The actual game HTML is:
+index.html
+(right here in the ROOT of this folder)

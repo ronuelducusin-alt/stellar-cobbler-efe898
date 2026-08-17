@@ -1,0 +1,1 @@
+import {getSupabase,json,getLeaderboard} from "./_shared.mjs";export default async()=>{try{const s=getSupabase();return json({leaderboard:await getLeaderboard(s)})}catch(e){console.error(e);return json({error:"Could not load leaderboard."},500)}};export const config={path:"/.netlify/functions/leaderboard"};

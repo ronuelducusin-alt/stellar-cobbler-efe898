@@ -1,0 +1,11 @@
+{
+  "name": "mosquito-zapper-decimal-defense",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@supabase/supabase-js": "^2"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

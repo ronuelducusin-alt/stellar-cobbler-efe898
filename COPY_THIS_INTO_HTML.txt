@@ -1,0 +1,16 @@
+OPEN: index.html in Notepad
+PRESS: Ctrl + F
+SEARCH: SUPABASE SETUP
+
+Replace ONLY these 2 placeholders:
+
+const SUPABASE_PUBLIC_CONFIG = {
+  url: "https://YOUR_PROJECT_REF.supabase.co",
+  publishableKey: "sb_publishable_YOUR_KEY_HERE"
+};
+
+SAVE the file.
+
+IMPORTANT:
+DO NOT put your sb_secret_... key in the HTML.
+The secret key goes only in Netlify Environment Variables.

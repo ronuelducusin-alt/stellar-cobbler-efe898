@@ -1,0 +1,29 @@
+THIS BUILD FIXES THE NON-WORKING SIGN IN BUTTON.
+
+CAUSE:
+The previous STORAGE_SAVE_FIX accidentally produced invalid JavaScript
+around uploadSignedBlob(), so the browser stopped reading the script.
+That meant SIGN IN & CONTINUE had no working JavaScript handler.
+
+DO THIS:
+1. Replace your GitHub repository files with this package.
+2. Make sure index.html is in the ROOT.
+3. Commit the changes.
+4. Netlify -> Deploys -> Trigger deploy -> Deploy site.
+5. Hard refresh the site or open it in an Incognito tab.
+6. Enter a name and click SIGN IN & CONTINUE.
+
+EXPECTED:
+- School Activity Monitoring popup opens.
+- YES asks for camera + microphone.
+- If allowed, the game starts.
+
+STORAGE:
+If your game-recordings bucket already exists, run:
+supabase/REPAIR_STORAGE.sql
+
+BACKEND CHECK AFTER DEPLOY:
+https://YOUR-SITE.netlify.app/.netlify/functions/storage-health
+
+A healthy backend returns:
+{"ok":true,...}
